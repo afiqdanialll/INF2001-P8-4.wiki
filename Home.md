@@ -6,6 +6,10 @@ Please navigate to the different parts of the wiki using the menu on the right-h
 
 [Project Name] is a web-based workload management system that provides both employees and administrative an interactive and visual interface to manage job assignments, working hours and availability. 
 
+## Team Charter
+
+The team's charter can be found in the following link: https://docs.google.com/document/d/1IdJ1kbz8e0AkkP5-y9-Muv0Tz_qk_BAP/edit?usp=sharing&ouid=101149273859224262860&rtpof=true&sd=true
+
 ## Features
 
  - Interactive Dashboard: The system provides an interactive and visually appealing dashboard for both employees and managers to easily visualize manpower availability, job assignments, and workload distribution.
