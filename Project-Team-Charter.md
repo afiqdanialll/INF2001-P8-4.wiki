@@ -162,7 +162,7 @@
 </td>
 		</tr>
 		<tr>
-			<td><b>Final Grade<i>Acknowledgement<i></b></td>
+			<td><b>Final Grade<br><i>Acknowledgement<i></b></td>
 			<td>Marks are individualised. Students who have made the most contribution gets the team grade. Students who have made less contribution gets a lower grade. <b>Students who have made zero contribution gets nothing. There is no reassessment for the project.</b></td>
 		</tr>
 	</tbody>
