@@ -24,7 +24,7 @@ https://docs.google.com/document/d/1IdJ1kbz8e0AkkP5-y9-Muv0Tz_qk_BAP/edit?usp=sh
 			<td>Ivan Lee Sen Yao</td>
 			<td>2200801</td>
 			<td>@ivanlsy</td>
-			<td></td>
+			<td>System Architect</td>
 		</tr>
 		<tr>
 			<td><b>3</b></td>
