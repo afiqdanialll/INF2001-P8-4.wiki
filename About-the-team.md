@@ -1,3 +1,6 @@
+## Team Charter Doc Link
+https://docs.google.com/document/d/1IdJ1kbz8e0AkkP5-y9-Muv0Tz_qk_BAP/edit?usp=sharing&ouid=101149273859224262860&rtpof=true&sd=true
+
 ## Team 
 
 <table>
