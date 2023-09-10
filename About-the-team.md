@@ -133,7 +133,7 @@
 		</tr>
 		<tr>
 			<td><b>How can I best contribute?</b></td>
-			<td></td>
+			<td>Ideation</td>
 		</tr>
 		<tr>
 			<td><b>What do I need help with?</b></td>
