@@ -150,7 +150,7 @@
 			<td>Provide feedback, discuss, and decide as a team if the proposed improvement should be implemented.</td>
 		</tr>
 		<tr>
-			<td><b>Avoiding Plagiarism <i>Acknowledgement<i></b></td>
+			<td><b>Avoiding Plagiarism<br><i>Acknowledgement<i></b></td>
 			<td>An act of plagiarism by one member will affect the grade of <b>ALL</b> members.</td>
 		</tr>
 		<tr>
